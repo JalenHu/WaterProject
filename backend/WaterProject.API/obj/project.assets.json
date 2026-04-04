@@ -577,11 +577,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/jalen/Documents/Education/Winter2026/IS413/WaterProject/backend/WaterProject.API/WaterProject.API.csproj",
+      "projectUniqueName": "/Users/jalen/Documents/Education/Winter2026/IS413/WaterProject/WaterProject-Phase02/backend/WaterProject.API/WaterProject.API.csproj",
       "projectName": "WaterProject.API",
-      "projectPath": "/Users/jalen/Documents/Education/Winter2026/IS413/WaterProject/backend/WaterProject.API/WaterProject.API.csproj",
+      "projectPath": "/Users/jalen/Documents/Education/Winter2026/IS413/WaterProject/WaterProject-Phase02/backend/WaterProject.API/WaterProject.API.csproj",
       "packagesPath": "/Users/jalen/.nuget/packages/",
-      "outputPath": "/Users/jalen/Documents/Education/Winter2026/IS413/WaterProject/backend/WaterProject.API/obj/",
+      "outputPath": "/Users/jalen/Documents/Education/Winter2026/IS413/WaterProject/WaterProject-Phase02/backend/WaterProject.API/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/jalen/.nuget/NuGet/NuGet.Config"

@@ -1,3 +1,5 @@
+using System.Runtime.InteropServices;
+using System.Security.Authentication.ExtendedProtection;
 using Microsoft.EntityFrameworkCore;
 using WaterProject.API.Data;
 
@@ -11,7 +13,14 @@ builder.Services.AddOpenApi();
 builder.Services.AddDbContext<WaterDbContext>(options =>
     options.UseSqlite(builder.Configuration.GetConnectionString("WaterConnection")));
 
-builder.Services.AddCors();
+builder.Services.AddCors( options => options.AddPolicy(
+    "AllowReactApp",
+    policy =>
+    {
+        policy.WithOrigins("http://localhost:3000")
+              .AllowAnyHeader()
+              .AllowAnyMethod();
+    }));
 
 var app = builder.Build();
 
@@ -21,7 +30,7 @@ if (app.Environment.IsDevelopment())
     app.MapOpenApi();
 }
 
-app.UseCors(x => x.WithOrigins("http://localhost:3000"));
+app.UseCors("AllowReactApp");
 
 app.UseHttpsRedirection();
 
