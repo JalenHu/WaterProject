@@ -11,7 +11,7 @@ function CategoryFilter ({selectedCategories, setSelectedCategories}:
     useEffect(() => {
         const fetchCategories = async () => {
             try
-            {const response = await fetch('https://localhost:5000/api/Water/GetProjectTypes');
+            {const response = await fetch('https://waterproject-jalen-backend-fdd5gza7fkcbc0fu.westus2-01.azurewebsites.net/api/Water/GetProjectTypes');
             const data = await response.json();
             console.log('Fetched categories:', data);
             setCategories(data);}

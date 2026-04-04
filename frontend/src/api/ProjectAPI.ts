@@ -1,6 +1,6 @@
 import type { Project } from "../types/Project";
 
-const API_URL = 'https://https://waterproject-jalen-backend-fdd5gza7fkcbc0fu.westus2-01.azurewebsites.net/api/Water/AllProjects:5000/api/Water';
+const API_URL = 'https://waterproject-jalen-backend-fdd5gza7fkcbc0fu.westus2-01.azurewebsites.net/api/Water/AllProjects:5000/api/Water';
 
 interface FetchProjectsResponse {
   projects: Project[];
