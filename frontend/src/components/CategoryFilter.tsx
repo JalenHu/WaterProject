@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import './CategoryFilter.css';
 
+const API_URL = 'https://waterproject-jalen-backend-fdd5gza7fkcbc0fu.westus2-01.azurewebsites.net/api/Water';
+
 function CategoryFilter ({selectedCategories, setSelectedCategories}: 
     {selectedCategories: string[], setSelectedCategories: (selectedCategories: string[]) => void})
     
@@ -11,7 +13,7 @@ function CategoryFilter ({selectedCategories, setSelectedCategories}:
     useEffect(() => {
         const fetchCategories = async () => {
             try
-            {const response = await fetch('https://waterproject-jalen-backend-fdd5gza7fkcbc0fu.westus2-01.azurewebsites.net/api/Water/GetProjectTypes');
+            {const response = await fetch(`${API_URL}/GetProjectTypes`);
             const data = await response.json();
             console.log('Fetched categories:', data);
             setCategories(data);}
