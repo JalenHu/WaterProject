@@ -17,7 +17,7 @@ builder.Services.AddCors( options => options.AddPolicy(
     "AllowReactApp",
     policy =>
     {
-        policy.WithOrigins("http://localhost:3000")
+        policy.WithOrigins("http://localhost:3000", "https://proud-flower-07f45021e1.azurestaticapps.net")
               .AllowAnyHeader()
               .AllowAnyMethod();
     }));
